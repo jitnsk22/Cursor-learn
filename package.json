@@ -5,7 +5,8 @@
   "description": "Hello World learning project",
   "scripts": {
     "start": "node src/index.js",
-    "web": "node src/server.js"
+    "web": "node src/server.js",
+    "test": "node test/smoke.test.js"
   },
   "engines": {
     "node": ">=18"
