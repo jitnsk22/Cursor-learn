@@ -127,8 +127,10 @@ Learn-Test2/
 3. Should F3 (custom name) be included now, or kept for later?
 4. Is the default port `3000` acceptable?
 
+**Decision (2026-12-12):** Approved with the defaults above: Node.js with plain HTML/CSS, F1 through F3 all included, port `3000`.
+
 ## 14. Approval
 
 | Role     | Name | Decision (Approve / Changes needed) | Date |
 | -------- | ---- | ----------------------------------- | ---- |
-| Owner    |      |                                     |      |
+| Owner    | abhijitd | Approve                         | 2026-12-12 |
